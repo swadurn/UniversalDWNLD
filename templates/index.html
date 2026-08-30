@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Downloader</title>
+    <style>
+        body { background: #1a1a1a; color: #e0e0e0; font-family: Arial, sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { background: #2d2d2d; padding: 40px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.8); width: 400px; text-align: center; }
+        input, select, button { width: 100%; padding: 12px; margin: 8px 0; border: none; border-radius: 6px; font-size: 16px; background: #3a3a3a; color: #fff; }
+        button { background: #4CAF50; cursor: pointer; font-weight: bold; }
+        button:hover { background: #45a049; }
+        label { display: block; text-align: left; margin-top: 12px; }
+        h1 { margin-bottom: 20px; color: #fff; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⬇️ Загрузчик</h1>
+        <form method="post">
+            <label>Ссылка</label>
+            <input type="text" name="url" placeholder="Вставьте ссылку" required>
+            <label>Формат</label>
+            <select name="format">
+                <option value="mp4">MP4 (видео)</option>
+                <option value="mp3">MP3 (аудио)</option>
+            </select>
+            <button type="submit">Скачать</button>
+        </form>
+    </div>
+</body>
+</html>
